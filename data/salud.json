@@ -1,4 +1,10 @@
 {
- "generado": "2026-12-08T16:57:45.822Z",
- "lecturas": []
+ "generado": "2026-12-09T19:11:33.434Z",
+ "lecturas": [
+  {
+   "nombre": "BOC 2026",
+   "ok": true,
+   "detalle": "1 números leídos (último 246)"
+  }
+ ]
 }
