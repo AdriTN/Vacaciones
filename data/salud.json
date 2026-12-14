@@ -1,4 +1,15 @@
 {
- "generado": "2026-12-13T20:08:13.455Z",
- "lecturas": []
+ "generado": "2026-12-14T23:01:46.008Z",
+ "lecturas": [
+  {
+   "nombre": "BOC 2026",
+   "ok": true,
+   "detalle": "1 números leídos (último 249)"
+  },
+  {
+   "nombre": "BOC-A-2026-249-4358",
+   "ok": false,
+   "detalle": "no aparece Las Palmas de Gran Canaria"
+  }
+ ]
 }
