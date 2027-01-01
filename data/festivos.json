@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-31T13:19:15.300Z",
+ "generado": "2027-01-01T13:50:25.250Z",
  "anios": {
   "2026": {
    "estado": "oficial",
@@ -257,6 +257,103 @@
     },
     {
      "fecha": "2028-12-25",
+     "nombre": "Navidad",
+     "tipo": "nacional",
+     "estimado": true
+    }
+   ]
+  },
+  "2029": {
+   "estado": "estimado",
+   "fuente": "Calculado con las reglas oficiales; aún no se ha publicado el calendario de este año.",
+   "notas": [],
+   "festivos": [
+    {
+     "fecha": "2029-01-01",
+     "nombre": "Año Nuevo",
+     "tipo": "nacional",
+     "estimado": true
+    },
+    {
+     "fecha": "2029-01-06",
+     "nombre": "Epifanía del Señor",
+     "tipo": "nacional",
+     "estimado": true
+    },
+    {
+     "fecha": "2029-02-13",
+     "nombre": "Martes de Carnaval",
+     "tipo": "local",
+     "estimado": true
+    },
+    {
+     "fecha": "2029-03-29",
+     "nombre": "Jueves Santo",
+     "tipo": "autonomico",
+     "estimado": true
+    },
+    {
+     "fecha": "2029-03-30",
+     "nombre": "Viernes Santo",
+     "tipo": "nacional",
+     "estimado": true
+    },
+    {
+     "fecha": "2029-05-01",
+     "nombre": "Fiesta del Trabajo",
+     "tipo": "nacional",
+     "estimado": true
+    },
+    {
+     "fecha": "2029-05-30",
+     "nombre": "Día de Canarias",
+     "tipo": "autonomico",
+     "estimado": true
+    },
+    {
+     "fecha": "2029-06-24",
+     "nombre": "Fundación de la ciudad (San Juan)",
+     "tipo": "local",
+     "estimado": true
+    },
+    {
+     "fecha": "2029-08-15",
+     "nombre": "Asunción de la Virgen",
+     "tipo": "nacional",
+     "estimado": true
+    },
+    {
+     "fecha": "2029-09-08",
+     "nombre": "Nuestra Señora del Pino",
+     "tipo": "insular",
+     "estimado": true
+    },
+    {
+     "fecha": "2029-10-12",
+     "nombre": "Fiesta Nacional de España",
+     "tipo": "nacional",
+     "estimado": true
+    },
+    {
+     "fecha": "2029-11-01",
+     "nombre": "Todos los Santos",
+     "tipo": "nacional",
+     "estimado": true
+    },
+    {
+     "fecha": "2029-12-06",
+     "nombre": "Día de la Constitución",
+     "tipo": "nacional",
+     "estimado": true
+    },
+    {
+     "fecha": "2029-12-08",
+     "nombre": "Inmaculada Concepción",
+     "tipo": "nacional",
+     "estimado": true
+    },
+    {
+     "fecha": "2029-12-25",
      "nombre": "Navidad",
      "tipo": "nacional",
      "estimado": true
